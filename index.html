@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro y menú | Flor de Luna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Chango&family=Open+Sans:wght@400;700&family=Pragati+Narrow:wght@700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="banner">
+    <h1 class="marca">FLOR<br>DE<br>LUNA</h1>
+    <p class="titulo-menu">NUESTRO<br>MENU</p>
+  </header>
+
+  <p class="lema">Disfruta de nuestros productos</p>
+
+  <form class="pedido-form" action="gracias.html">
+    <section class="registro">
+    <div class="campos">
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" name="nombre" placeholder="nombre" required>
+
+      <label for="correo">Correo</label>
+      <input type="email" id="correo" name="correo" placeholder="@gmail.com" required>
+
+      <label for="pago">Metodo de pago</label>
+      <select id="pago" name="pago" required>
+        <option>Efectivo</option>
+        <option>Tarjeta</option>
+        <option>Transferencia</option>
+      </select>
+    </div>
+    </section>
+
+    <div class="menu">
+    <main class="productos">
+      <article class="producto">
+        <img src="img/capuccino.jpg" alt="Capuccino">
+        <h2>Capuccino</h2>
+        <select class="pildora" name="cantidad-capuccino" aria-label="Cantidad de Capuccino">
+          <option value="">Cantidad</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+        </select>
+        <select class="pildora" name="tamano-capuccino" aria-label="Tamaño de Capuccino">
+          <option value="">Tamaño</option>
+          <option>Chico</option>
+          <option>Mediano</option>
+          <option>Grande</option>
+        </select>
+        <button type="button" class="pildora">Añadir</button>
+      </article>
+
+      <article class="producto">
+        <img src="img/latte.jpg" alt="Latte">
+        <h2>Latte</h2>
+        <select class="pildora" name="cantidad-latte" aria-label="Cantidad de Latte">
+          <option value="">Cantidad</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+        </select>
+        <select class="pildora" name="tamano-latte" aria-label="Tamaño de Latte">
+          <option value="">Tamaño</option>
+          <option>Chico</option>
+          <option>Mediano</option>
+          <option>Grande</option>
+        </select>
+        <button type="button" class="pildora">Añadir</button>
+      </article>
+
+      <article class="producto">
+        <img src="img/espresso.jpg" alt="Espresso">
+        <h2>Espresso</h2>
+        <select class="pildora" name="cantidad-espresso" aria-label="Cantidad de Espresso">
+          <option value="">Cantidad</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+        </select>
+        <select class="pildora" name="tamano-espresso" aria-label="Tamaño de Espresso">
+          <option value="">Tamaño</option>
+          <option>Chico</option>
+          <option>Mediano</option>
+          <option>Grande</option>
+        </select>
+        <button type="button" class="pildora">Añadir</button>
+      </article>
+    </main>
+
+    <footer class="pie-menu">
+      <fieldset class="entrega">
+        <label>Para llevar <input type="radio" name="entrega" value="llevar" required></label>
+        <label>En local <input type="radio" name="entrega" value="local"></label>
+      </fieldset>
+      <button type="submit" class="boton-cafe confirmar">REGISTRAR</button>
+    </footer>
+    </div>
+  </form>
+  <script src="funcionamiento.js"></script>
+</body>
+</html>
